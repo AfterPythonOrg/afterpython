@@ -4,7 +4,7 @@ channels = ["conda-forge"]
 name = "afterpython"
 platforms = ["win-64", "linux-64", "osx-arm64", "osx-64"]
 # NOTE: should match with setup-pixi in ci.yml
-requires-pixi = ">=0.84.1"
+requires-pixi = ">=0.85.0"
 # FIXME: set it back to "14 days" when the package is stable
 exclude-newer = "0d"
 
@@ -36,23 +36,23 @@ gh = ">=2.102.0"
 [pypi-dependencies]
 click = ">=8.5.1"
 trogon = ">=0.6.0"
-httpx2 = ">=2.16.0"
+httpx2 = ">=2.17.0"
 tomlkit = ">=0.15.2"
 ruamel-yaml = ">=0.19.1"
 gitpython = ">=3.2.1"
 python-dotenv = ">=1.2.4"
 pyproject-metadata = ">=0.12.1"
 jupytext = ">=1.19.6"
-mystmd = ">=1.12.0"
+mystmd = ">=1.15.0"
 pdoc = ">=16.0.0"
-ruff = ">=0.17.4"
-prek = ">=0.5.10"
-ty = ">=0.0.99"
+ruff = ">=0.17.6"
+prek = ">=0.6.0"
+ty = ">=1.0.0"
 git-cliff = ">=2.14.2"
 questionary = ">=2.1.1"
 
 [feature.optional.pypi-dependencies]
-marimo = { version = ">=0.25.2", extras = ["recommended", "lsp"] }
+marimo = { version = ">=0.26.0", extras = ["recommended", "lsp"] }
 
 [feature.dev.pypi-dependencies]
 afterpython = { path = ".", editable = true }

@@ -33,24 +33,24 @@ requires-python = ">=3.13"
 dependencies = [
     "click>=8.5.1",
     "trogon>=0.6.0",
-    "httpx2>=2.16.0",
+    "httpx2>=2.17.0",
     "tomlkit>=0.15.2",
     "ruamel-yaml>=0.19.1",
     "gitpython>=3.2.1",
     "python-dotenv>=1.2.4",
     "pyproject-metadata>=0.12.1",
     "jupytext>=1.19.6",
-    "mystmd>=1.12.0",
+    "mystmd>=1.15.0",
     "pdoc>=16.0.0",
-    "ruff>=0.17.4",
-    "prek>=0.5.10",
-    "ty>=0.0.99",
+    "ruff>=0.17.6",
+    "prek>=0.6.0",
+    "ty>=1.0.0",
     "git-cliff>=2.14.2",
     "questionary>=2.1.1",
 ]
 
 [project.optional-dependencies]
-marimo = ["marimo[recommended,lsp]>=0.25.2"]
+marimo = ["marimo[recommended,lsp]>=0.26.0"]
 
 [project.urls]
 homepage = "https://afterpython.afterpython.org"
@@ -62,7 +62,7 @@ ap = "afterpython.main:run_cli"
 pcu = "afterpython.main:run_pcu"
 
 [build-system]
-requires = ["uv_build>=0.13.7,<0.14.0"]
+requires = ["uv_build>=0.13.9,<0.14.0"]
 build-backend = "uv_build"
 
 [tool.uv]
