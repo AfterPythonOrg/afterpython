@@ -1,3 +1,10 @@
+## [0.5.4](https://github.com/AfterPythonOrg/afterpython/compare/v0.5.3...v0.5.4) - 2026-12-02
+
+### 🐛 Bug Fixes
+
+- *(website)* Give logo and icons fallback sizes so they can't flash large before CSS loads
+- *(website)* Format post dates in UTC so they don't show a day early west of UTC
+
 ## [0.5.3](https://github.com/AfterPythonOrg/afterpython/compare/v0.5.2...v0.5.3) - 2026-11-12
 
 ### 🐛 Bug Fixes
