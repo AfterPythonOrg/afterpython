@@ -1,3 +1,9 @@
+## [0.5.6](https://github.com/AfterPythonOrg/afterpython/compare/v0.5.5...v0.5.6) - 2026-12-12
+
+### 🐛 Bug Fixes
+
+- *(website)* Make the landing page and nav usable on phones
+
 ## [0.5.5](https://github.com/AfterPythonOrg/afterpython/compare/v0.5.4...v0.5.5) - 2026-12-02
 
 ### ⚙️ Miscellaneous Tasks
