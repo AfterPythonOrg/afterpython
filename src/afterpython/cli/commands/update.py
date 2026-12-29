@@ -155,6 +155,13 @@ update.add_command(dependencies, name="deps")  # alias for "dependencies"
 @click.option("--deploy", is_flag=True, help="Update .github/workflows/deploy.yml")
 @click.option("--ci", is_flag=True, help="Update .github/workflows/ci.yml")
 @click.option("--release", is_flag=True, help="Update .github/workflows/release.yml")
+@click.option("--codeql", is_flag=True, help="Update .github/workflows/codeql.yml")
+@click.option("--audit", is_flag=True, help="Update .github/workflows/audit.yml")
+@click.option(
+    "--test-latest-deps",
+    is_flag=True,
+    help="Update .github/workflows/test-latest-deps.yml",
+)
 @click.option("--dependabot", is_flag=True, help="Update .github/dependabot.yml")
 @click.option(
     "--all",
@@ -171,11 +178,14 @@ def workflows(
     deploy: bool,
     ci: bool,
     release: bool,
+    codeql: bool,
+    audit: bool,
+    test_latest_deps: bool,
     dependabot: bool,
     all_: bool,
     no_backup: bool,
 ):
-    """Update GitHub Actions workflow files (deploy, ci, release, dependabot)
+    """Update GitHub Actions workflow files (deploy, ci, release, codeql, audit, test-latest-deps, dependabot)
 
     Existing files are backed up to <file>.backup before being overwritten
     so user customizations (matrix tweaks, extra steps, etc.) aren't lost.
@@ -189,6 +199,9 @@ def workflows(
         "deploy": deploy,
         "ci": ci,
         "release": release,
+        "codeql": codeql,
+        "audit": audit,
+        "test-latest-deps": test_latest_deps,
         "dependabot": dependabot,
     }
     individual = [name for name, picked in selected_flags.items() if picked]

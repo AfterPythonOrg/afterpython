@@ -9,7 +9,15 @@ import afterpython as ap
 # Workflow names supported by `create_workflow` / `update_workflow_file`.
 # "dependabot" is included even though it lives at .github/dependabot.yml
 # (not under workflows/) so a single CLI surface can refresh all GH templates.
-VALID_WORKFLOWS = ("deploy", "ci", "release", "dependabot")
+VALID_WORKFLOWS = (
+    "deploy",
+    "ci",
+    "release",
+    "codeql",
+    "audit",
+    "test-latest-deps",
+    "dependabot",
+)
 
 
 def _resolve_workflow_target(name: str) -> tuple[Path, Path]:

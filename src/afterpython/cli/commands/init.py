@@ -214,6 +214,21 @@ def _select_steps(yes: bool, skip_website: bool, ask_commit_types: bool) -> set[
         ("ty", "ty: type checking (`ap check`)", True),
         ("cliff", "git-cliff: changelog", True),
         ("release", "Release workflow (.github/workflows/release.yml)", True),
+        (
+            "codeql",
+            "CodeQL: security scan of your code (skipped in private repos)",
+            True,
+        ),
+        (
+            "audit",
+            "Audit: check uv.lock for known vulnerabilities",
+            True,
+        ),
+        (
+            "test-latest-deps",
+            "Weekly tests with the latest dependencies",
+            True,
+        ),
         ("dependabot", "Dependabot (auto-update GitHub Actions versions)", True),
     ]
 
@@ -300,6 +315,12 @@ def init(ctx, yes, skip_website: bool):
             skip_notices.append(notice)
         if "release" in steps:
             create_workflow("release")
+        if "codeql" in steps:
+            create_workflow("codeql")
+        if "audit" in steps:
+            create_workflow("audit")
+        if "test-latest-deps" in steps:
+            create_workflow("test-latest-deps")
         if "dependabot" in steps:
             create_dependabot()
     except BaseException:

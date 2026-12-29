@@ -28,6 +28,8 @@
 [ruff]: https://docs.astral.sh/ruff/
 [ty]: https://docs.astral.sh/ty/
 [git-cliff]: https://git-cliff.org/
+[Betterleaks]: https://github.com/betterleaks/betterleaks
+[CodeQL]: https://codeql.github.com/
 
 ## Problem
 Going from **writing Python code to publishing and maintaining a package** is **time-consuming**.
@@ -96,4 +98,6 @@ ap tui
 - [pagefind]
 - [WebLLM]
 - [git-cliff]
+- [Betterleaks]
+- [CodeQL]
 <!-- - [pixi] -->

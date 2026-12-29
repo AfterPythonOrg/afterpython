@@ -14,6 +14,9 @@
 [uv]: https://docs.astral.sh/uv/
 [ruff]: https://docs.astral.sh/ruff/
 [ty]: https://docs.astral.sh/ty/
+[git-cliff]: https://git-cliff.org/
+[Betterleaks]: https://github.com/betterleaks/betterleaks
+[CodeQL]: https://codeql.github.com/
 
 # Overview
 
@@ -54,4 +57,7 @@ ap tui
 - [pagefind]
 - [WebLLM]
 - [ty]
+- [git-cliff]
+- [Betterleaks]
+- [CodeQL]
 <!-- - [pixi] -->
