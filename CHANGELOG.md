@@ -1,3 +1,17 @@
+## [0.6.0](https://github.com/AfterPythonOrg/afterpython/compare/v0.5.6...v0.6.0) - 2026-12-29
+
+### 🚀 Features
+
+- Add security scanning and latest dependency tests to the templates
+
+### 🐛 Bug Fixes
+
+- Update website packages with known vulnerabilities
+
+### ⚙️ Miscellaneous Tasks
+
+- Add codeql, audit and latest dependency workflows and the betterleaks hook
+
 ## [0.5.6](https://github.com/AfterPythonOrg/afterpython/compare/v0.5.5...v0.5.6) - 2026-12-12
 
 ### 🐛 Bug Fixes
