@@ -1,3 +1,10 @@
+## [0.6.1](https://github.com/AfterPythonOrg/afterpython/compare/v0.6.0...v0.6.1) - 2026-12-29
+
+### ⚙️ Miscellaneous Tasks
+
+- Add time limits to the workflows
+- Cancel outdated runs when a newer push arrives
+
 ## [0.6.0](https://github.com/AfterPythonOrg/afterpython/compare/v0.5.6...v0.6.0) - 2026-12-29
 
 ### 🚀 Features
